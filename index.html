@@ -1,0 +1,148 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tom's Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Home splash screen section -->
+    <header class="home">
+        <h1>Hi, I’m Tom 👋</h1>
+        <p>Recent Computer Science graduate from Hull University 🎓 | Aspiring Software Developer</p>
+        <a href="#projects" class="btn">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>
+                I’m a recent Computer Science graduate from the University of Hull
+                with a passion for software development and problem-solving.
+                I enjoy writing clean, efficient code and continuously developing my technical skills,
+                with experience in languages such as C# and C++. Alongside my academic projects,
+                I’ve built strong collaboration and communication skills through over five years in customer-facing roles,
+                which taught me the value of teamwork and adaptability.
+                I’m eager to bring this mix of technical ability and practical experience into a junior software development role,
+                while continuing to grow as a developer.
+            </p>
+            <a href="https://drive.google.com/file/d/182SnLF57LLCBGrnGgcxAuTk6pHrlwnt-/view?usp=sharing" class="cv-button" target="_blank">📄 View CV</a>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+
+            <!-- Inventory App -->
+            <div class="project-card">
+                <h3>C# Inventory App</h3>
+                <div class="tabs">
+                    <button class="tab active" onclick="showTab(this, 'console')">Console</button>
+                    <button class="tab" onclick="showTab(this, 'forms')">Forms</button>
+                </div>
+
+                <!-- Console Version -->
+                <div class="tab-content console active">
+                    <p>
+                        <strong>Console Version:</strong>
+                        A C# console application for managing small business inventory.
+                        It allows users to add, edit, and search items directly through the command line, with CSV file handling for persistent data storage.
+                        The project applies object-oriented programming and input validation to ensure accuracy, reliability, and maintainability.
+                    </p>
+                    <a href="https://github.com/tomhammond2/Inventory-Management-System-Console.git" target="_blank">View Console Version</a>
+                </div>
+
+                <!-- Forms Version -->
+                <div class="tab-content forms">
+                    <p>
+                        <strong>Forms Version:</strong> A C# Windows Forms app upgraded from a console-based project.
+                        It retains adding, editing, and searching functionality while adding a graphical interface for improved usability.
+                        Data is managed via CSV files, giving experience in GUI development and user-focused design.
+                    </p>
+                    <a href="https://github.com/tomhammond2/Inventory-Management-System-Forms.git" target="_blank">View Forms Version</a>
+                </div>
+
+            </div>
+
+            <!-- Campus Food Delivery App -->
+            <div class="project-card">
+                <h3>Campus Food Delivery App (Group Project)</h3>
+                <div class="tabs">
+                    <button class="tab active" onclick="showTab(this, 'alpha')">Alpha</button>
+                    <button class="tab" onclick="showTab(this, 'release')">Release</button>
+                </div>
+
+                <!-- Alpha Version -->
+                <div class="tab-content alpha active">
+                    <p>
+                        <strong>Alpha Version:</strong>
+                        A basic forms-based application developed as an alpha prototype to demonstrate the concept of campus food delivery.
+                        Students could order food and drinks to their on-campus rooms, and authorized members could sign up as delivery personnel.
+                        Focused on proving functionality and the delivery workflow.
+                    </p>
+                    <a href="https://github.com/tomhammond2/Campus-Food-Delivery-App-Alpha.git" target="_blank">View Alpha Version</a>
+                </div>
+
+                <!-- Release Version -->
+                <div class="tab-content release">
+                    <p>
+                        <strong>Release Version:</strong>
+                        The release version of the campus food delivery app, rebuilt as a React web application for improved usability and scalability.
+                        Students can place orders for on-campus delivery, and authorized members manage deliveries.
+                        Unlike commercial apps, it targets only campus locations, providing fast, convenient service for the university community.
+                    </p>
+                    <a href="https://github.com/tomhammond2/Campus-Food-Delivery-App-Live.git" target="_blank">View Release Version</a>
+                </div>
+
+            </div>
+
+            <!-- OBD Project -->
+            <div class="project-card">
+                <h3>OBD Car Dash</h3>
+                <p>
+                    A final year university project in which I developed an OBD (On-Board Diagnostics) dashboard using a Raspberry Pi and Python.
+                    The project aimed to display real-time vehicle data, though the code was not fully functional due to time constraints and working independently.
+                    Throughout the project, I applied Agile methodology to plan and track progress, gaining experience in self-management, iterative development, and integrating hardware with software.
+                </p>
+                <a href="https://github.com/tomhammond2/OBD-Dash-Project.git" target="_blank">View Project</a>
+            </div>
+
+
+            <!-- University Supervisor Booking App -->
+            <div class="project-card">
+                <h3>University Supervisor Booking App</h3>
+                <p>
+                    A web application for university students to book meetings with their supervisors and share their current feeling status.
+                    Students can log in to schedule appointments, while personal supervisors view their assigned students and senior supervisors oversee all.
+                    Built with HTML, CSS, and JavaScript as part of a university UI/UX project, the app is a work in progress with scope for further improvements.
+                </p>
+                <a href="https://github.com/tomhammond2/University-Supervisor-Booking-App.git" target="_blank">View Project</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container contact-container">
+            <h2>Contact</h2>
+            <div class="contact-links">
+                <a href="mailto:tomhammond83@hotmail.co.uk" target="_blank">✉️ Email</a>
+                <a href="https://github.com/tomhammond2" target="_blank">💻 GitHub</a>
+                <a href="https://www.linkedin.com/in/tom-hammond-1b0ba0221/" target="_blank">🔗 LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Thomas Hammond</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
